@@ -1,0 +1,8 @@
+{
+  "name": "Casas Campestres",
+  "description": "Plataforma inmobiliaria interactiva especializada en casas campestres seleccionadas en Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
