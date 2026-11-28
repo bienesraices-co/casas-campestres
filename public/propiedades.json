@@ -38,8 +38,8 @@
       "Casa de Huéspedes"
     ],
     "imagenes": [
-      "/src/assets/images/casa_llanogrande_moderna_1795820464641.jpg",
-      "/src/assets/images/interior_terraza_campestre_1795820468737.jpg"
+      "/images/casa_llanogrande_moderna_1795820464641.jpg",
+      "/images/interior_terraza_campestre_1795820468737.jpg"
     ],
     "motivo_venta": "Traslado laboral de los propietarios hacia Europa por un periodo indefinido.",
     "motivo_venta_en": "Owners relocating to Europe for an indefinite corporate assignment.",
@@ -79,8 +79,8 @@
     "servicios_publicos": ["Energía EPM", "Internet satelital y fibra", "Pozo séptico certificado"],
     "amenidades": ["Chimenea", "Vista Panorámica", "Sendero Ecológico", "Huerta Orgánica"],
     "imagenes": [
-      "/src/assets/images/casa_retiro_montana_1795820465947.jpg",
-      "/src/assets/images/interior_terraza_campestre_1795820468737.jpg"
+      "/images/casa_retiro_montana_1795820465947.jpg",
+      "/images/interior_terraza_campestre_1795820468737.jpg"
     ],
     "motivo_venta": "Consolidación patrimonial y adquisición de propiedad de menor escala para retiro.",
     "motivo_venta_en": "Portfolio consolidation as owners transition to a smaller retirement residence.",
@@ -127,8 +127,8 @@
       "Vista Panorámica"
     ],
     "imagenes": [
-      "/src/assets/images/casa_cerritos_hacienda_1795820465330.jpg",
-      "/src/assets/images/interior_terraza_campestre_1795820468737.jpg"
+      "/images/casa_cerritos_hacienda_1795820465330.jpg",
+      "/images/interior_terraza_campestre_1795820468737.jpg"
     ],
     "motivo_venta": "Cambio de residencia familiar hacia Medellín por estudios universitarios de los hijos.",
     "motivo_venta_en": "Family relocating to Medellín for their children’s university studies.",
@@ -168,8 +168,8 @@
     "servicios_publicos": ["Energía Enel", "Gas natural", "Internet fibra óptica"],
     "amenidades": ["Chimenea", "Seguridad 24/7", "Cava de Vinos", "Zona BBQ"],
     "imagenes": [
-      "/src/assets/images/casa_sopo_sabana_1795820466141.jpg",
-      "/src/assets/images/interior_terraza_campestre_1795820468737.jpg"
+      "/images/casa_sopo_sabana_1795820466141.jpg",
+      "/images/interior_terraza_campestre_1795820468737.jpg"
     ],
     "motivo_venta": "Liquidación de activo familiar tras sucesión consensuada entre herederos.",
     "motivo_venta_en": "Amicable family asset liquidation following estate settlement.",
@@ -208,8 +208,8 @@
     "servicios_publicos": ["Energía solar híbrida", "Red eléctrica", "Internet satelital"],
     "amenidades": ["Paneles Solares", "Chimenea", "Vista Panorámica", "Huerta Orgánica"],
     "imagenes": [
-      "/src/assets/images/casa_villadeleyva_piedra_1795820466160.jpg",
-      "/src/assets/images/interior_terraza_campestre_1795820468737.jpg"
+      "/images/casa_villadeleyva_piedra_1795820466160.jpg",
+      "/images/interior_terraza_campestre_1795820468737.jpg"
     ],
     "motivo_venta": null,
     "proposito_construccion": "Concebida como casa de descanso de baja huella hídrica y térmica para compradores del sector diplomático y cultural.",
@@ -248,8 +248,8 @@
     "servicios_publicos": ["Energía", "Gas propano centralizado", "Fibra óptica"],
     "amenidades": ["Chimenea", "Turco / Sauna", "Seguridad 24/7", "Sendero Ecológico"],
     "imagenes": [
-      "/src/assets/images/interior_terraza_campestre_1795820468737.jpg",
-      "/src/assets/images/casa_sopo_sabana_1795820466141.jpg"
+      "/images/interior_terraza_campestre_1795820468737.jpg",
+      "/images/casa_sopo_sabana_1795820466141.jpg"
     ],
     "motivo_venta": "Inversión en proyecto agroindustrial en el Eje Cafetero.",
     "motivo_venta_en": "Capital reallocation into an agro-industrial venture in the Coffee Axis.",
@@ -289,8 +289,8 @@
     "servicios_publicos": ["Energía EDEQ", "Gas domiciliario", "Fibra óptica"],
     "amenidades": ["Piscina", "Zona BBQ", "Seguridad 24/7", "Huerta Orgánica"],
     "imagenes": [
-      "/src/assets/images/casa_cerritos_hacienda_1795820465330.jpg",
-      "/src/assets/images/casa_llanogrande_moderna_1795820464641.jpg"
+      "/images/casa_cerritos_hacienda_1795820465330.jpg",
+      "/images/casa_llanogrande_moderna_1795820464641.jpg"
     ],
     "motivo_venta": "Propietario cambia a apartamento urbano en Pereira por cercanía familiar.",
     "motivo_venta_en": "Owner downsizing to an urban apartment in Pereira to be closer to family.",
@@ -345,7 +345,7 @@
     "municipio": "Fredonia",
     "departamento": "Antioquia",
     "area_terreno": 85000,
-    "imagenes": ["/src/assets/images/casa_cerritos_hacienda_1795820465330.jpg"],
+    "imagenes": ["/images/casa_cerritos_hacienda_1795820465330.jpg"],
     "fecha_publicacion": "2026-11-20"
   },
   {
@@ -358,7 +358,7 @@
     "departamento": "Cundinamarca",
     "area_terreno": 3200,
     "area_construida": 2400,
-    "imagenes": ["/src/assets/images/casa_sopo_sabana_1795820466141.jpg"],
+    "imagenes": ["/images/casa_sopo_sabana_1795820466141.jpg"],
     "fecha_publicacion": "2026-11-19"
   }
 ]

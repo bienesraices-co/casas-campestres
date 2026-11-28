@@ -11,7 +11,7 @@ export interface RawProperty {
   slug: string;
   tipo: string;
   titulo: string;
-  titulo_en?: string;
+  titulo_en?: string | null;
   descripcion?: string | null;
   descripcion_en?: string | null;
   precio_cop: number;
@@ -46,7 +46,15 @@ export interface RawProperty {
 }
 
 export interface CountryHouseProperty extends RawProperty {
+  id: string;
+  slug: string;
   tipo: 'casa_campestre';
+  titulo: string;
+  precio_cop: number;
+  municipio: string;
+  imagenes: string[];
+  amenidades: string[];
+  servicios_publicos: string[];
 }
 
 export interface FilterState {
