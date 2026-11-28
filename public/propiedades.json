@@ -26,9 +26,16 @@
     "estrato": 6,
     "unidades_conjunto": 22,
     "lotes_totales": 28,
-    "fuentes_agua": ["Acueducto veredal EPM", "Reservorio de aguas lluvias 15.000 L"],
+    "fuentes_agua": [
+      "Acueducto veredal EPM",
+      "Reservorio de aguas lluvias 15.000 L"
+    ],
     "topografia": "Plana aprovechable al 100%",
-    "servicios_publicos": ["Energía subterránea", "Fibra óptica simétrica", "Gas por red"],
+    "servicios_publicos": [
+      "Energía subterránea",
+      "Fibra óptica simétrica",
+      "Gas por red"
+    ],
     "amenidades": [
       "Piscina Climatizada",
       "Chimenea",
@@ -74,10 +81,22 @@
     "estrato": 5,
     "unidades_conjunto": null,
     "lotes_totales": null,
-    "fuentes_agua": ["Nacimiento propio registrado", "Acueducto veredal"],
+    "fuentes_agua": [
+      "Nacimiento propio registrado",
+      "Acueducto veredal"
+    ],
     "topografia": "Ondulada suave con mirador natural",
-    "servicios_publicos": ["Energía EPM", "Internet satelital y fibra", "Pozo séptico certificado"],
-    "amenidades": ["Chimenea", "Vista Panorámica", "Sendero Ecológico", "Huerta Orgánica"],
+    "servicios_publicos": [
+      "Energía EPM",
+      "Internet satelital y fibra",
+      "Pozo séptico certificado"
+    ],
+    "amenidades": [
+      "Chimenea",
+      "Vista Panorámica",
+      "Sendero Ecológico",
+      "Huerta Orgánica"
+    ],
     "imagenes": [
       "/images/casa_retiro_montana_1795820465947.jpg",
       "/images/interior_terraza_campestre_1795820468737.jpg"
@@ -115,9 +134,16 @@
     "estrato": 6,
     "unidades_conjunto": 34,
     "lotes_totales": 40,
-    "fuentes_agua": ["Acueducto de Cerritos", "Tanque de reserva subterráneo 25.000 L"],
+    "fuentes_agua": [
+      "Acueducto de Cerritos",
+      "Tanque de reserva subterráneo 25.000 L"
+    ],
     "topografia": "Semiplana con terraza panorámica",
-    "servicios_publicos": ["Energía eléctrica", "Gas natural", "Fibra óptica"],
+    "servicios_publicos": [
+      "Energía eléctrica",
+      "Gas natural",
+      "Fibra óptica"
+    ],
     "amenidades": [
       "Piscina Infinita",
       "Jacuzzi",
@@ -163,10 +189,22 @@
     "estrato": 6,
     "unidades_conjunto": 18,
     "lotes_totales": 24,
-    "fuentes_agua": ["Acueducto municipal de Sopó", "Planta de tratamiento del conjunto"],
+    "fuentes_agua": [
+      "Acueducto municipal de Sopó",
+      "Planta de tratamiento del conjunto"
+    ],
     "topografia": "Plana de sabana",
-    "servicios_publicos": ["Energía Enel", "Gas natural", "Internet fibra óptica"],
-    "amenidades": ["Chimenea", "Seguridad 24/7", "Cava de Vinos", "Zona BBQ"],
+    "servicios_publicos": [
+      "Energía Enel",
+      "Gas natural",
+      "Internet fibra óptica"
+    ],
+    "amenidades": [
+      "Chimenea",
+      "Seguridad 24/7",
+      "Cava de Vinos",
+      "Zona BBQ"
+    ],
     "imagenes": [
       "/images/casa_sopo_sabana_1795820466141.jpg",
       "/images/interior_terraza_campestre_1795820468737.jpg"
@@ -203,10 +241,22 @@
     "estrato": 4,
     "unidades_conjunto": null,
     "lotes_totales": null,
-    "fuentes_agua": ["Pozo profundo concesionado", "Cosecha de agua lluvia"],
+    "fuentes_agua": [
+      "Pozo profundo concesionado",
+      "Cosecha de agua lluvia"
+    ],
     "topografia": "Plana desértica de montaña",
-    "servicios_publicos": ["Energía solar híbrida", "Red eléctrica", "Internet satelital"],
-    "amenidades": ["Paneles Solares", "Chimenea", "Vista Panorámica", "Huerta Orgánica"],
+    "servicios_publicos": [
+      "Energía solar híbrida",
+      "Red eléctrica",
+      "Internet satelital"
+    ],
+    "amenidades": [
+      "Paneles Solares",
+      "Chimenea",
+      "Vista Panorámica",
+      "Huerta Orgánica"
+    ],
     "imagenes": [
       "/images/casa_villadeleyva_piedra_1795820466160.jpg",
       "/images/interior_terraza_campestre_1795820468737.jpg"
@@ -243,10 +293,21 @@
     "estrato": 5,
     "unidades_conjunto": 29,
     "lotes_totales": 35,
-    "fuentes_agua": ["Acueducto propio del condominio"],
+    "fuentes_agua": [
+      "Acueducto propio del condominio"
+    ],
     "topografia": "Inclinación moderada con terraza nivelada",
-    "servicios_publicos": ["Energía", "Gas propano centralizado", "Fibra óptica"],
-    "amenidades": ["Chimenea", "Turco / Sauna", "Seguridad 24/7", "Sendero Ecológico"],
+    "servicios_publicos": [
+      "Energía",
+      "Gas propano centralizado",
+      "Fibra óptica"
+    ],
+    "amenidades": [
+      "Chimenea",
+      "Turco / Sauna",
+      "Seguridad 24/7",
+      "Sendero Ecológico"
+    ],
     "imagenes": [
       "/images/interior_terraza_campestre_1795820468737.jpg",
       "/images/casa_sopo_sabana_1795820466141.jpg"
@@ -284,10 +345,22 @@
     "estrato": 5,
     "unidades_conjunto": 45,
     "lotes_totales": 48,
-    "fuentes_agua": ["Acueducto del Quindío", "Tanque de respaldo 8.000 L"],
+    "fuentes_agua": [
+      "Acueducto del Quindío",
+      "Tanque de respaldo 8.000 L"
+    ],
     "topografia": "Plana",
-    "servicios_publicos": ["Energía EDEQ", "Gas domiciliario", "Fibra óptica"],
-    "amenidades": ["Piscina", "Zona BBQ", "Seguridad 24/7", "Huerta Orgánica"],
+    "servicios_publicos": [
+      "Energía EDEQ",
+      "Gas domiciliario",
+      "Fibra óptica"
+    ],
+    "amenidades": [
+      "Piscina",
+      "Zona BBQ",
+      "Seguridad 24/7",
+      "Huerta Orgánica"
+    ],
     "imagenes": [
       "/images/casa_cerritos_hacienda_1795820465330.jpg",
       "/images/casa_llanogrande_moderna_1795820464641.jpg"
@@ -325,10 +398,19 @@
     "estrato": null,
     "unidades_conjunto": null,
     "lotes_totales": null,
-    "fuentes_agua": ["Acueducto rural Mesa de los Santos"],
+    "fuentes_agua": [
+      "Acueducto rural Mesa de los Santos"
+    ],
     "topografia": null,
-    "servicios_publicos": ["Energía eléctrica", "Internet fibra local"],
-    "amenidades": ["Vista Panorámica", "Chimenea", "Zona BBQ"],
+    "servicios_publicos": [
+      "Energía eléctrica",
+      "Internet fibra local"
+    ],
+    "amenidades": [
+      "Vista Panorámica",
+      "Chimenea",
+      "Zona BBQ"
+    ],
     "imagenes": [],
     "motivo_venta": "Venta directa por traslado definitivo de los propietarios fuera del país.",
     "motivo_venta_en": "Direct sale due to permanent international relocation of the owners.",
@@ -345,7 +427,9 @@
     "municipio": "Fredonia",
     "departamento": "Antioquia",
     "area_terreno": 85000,
-    "imagenes": ["/images/casa_cerritos_hacienda_1795820465330.jpg"],
+    "imagenes": [
+      "/images/casa_cerritos_hacienda_1795820465330.jpg"
+    ],
     "fecha_publicacion": "2026-11-20"
   },
   {
@@ -358,7 +442,16 @@
     "departamento": "Cundinamarca",
     "area_terreno": 3200,
     "area_construida": 2400,
-    "imagenes": ["/images/casa_sopo_sabana_1795820466141.jpg"],
+    "imagenes": [
+      "/images/casa_sopo_sabana_1795820466141.jpg"
+    ],
     "fecha_publicacion": "2026-11-19"
+  },
+  {
+    "id": "prop-13",
+    "titulo": "Casa",
+    "tipo": "casa_campestre",
+    "municipio": "Armenia",
+    "precio_cop": 450000000
   }
 ]
