@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  bot-propiedades:
+    build: .
+    container_name: capta-bot-propiedades
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./bot.py:/app/bot.py
+      - ./config.py:/app/config.py
+      - whisper_cache:/root/.cache/whisper
+      - audio_temp:/tmp/audios
+    # No necesita puertos porque usa long polling
+
+volumes:
+  whisper_cache:
+    driver: local
+  audio_temp:
+    driver: local
