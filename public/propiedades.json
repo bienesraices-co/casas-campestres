@@ -453,5 +453,31 @@
     "tipo": "casa_campestre",
     "municipio": "Armenia",
     "precio_cop": 450000000
+  },
+  {
+    "id": "TG--1005760032449-1796011257",
+    "slug": "casa-esquina-cartago-tg--1005760032449-1796011257",
+    "tipo": "casa_campestre",
+    "titulo": "Casa esquina Cartago",
+    "descripcion": "SE VENDE CASA ESQUINERA - URBANIZACIÓN ARGOS ETAPA VI\n\n📍 Ubicación: Urbanización Argos Etapa VI – Cartago (Manzana 10, Lote 21)\n\n📐 Ficha Técnica (Áreas):\n\n· Área construida total: 181,02 m²\n· Primer piso: 87,20 m²\n· Segundo piso: 93,82 m²\n\n🛏️ Distribución de la Casa:\n\nPrimer Piso:\n\n· Garaje\n· Sala y comedor\n· Cocina integral\n· Baño social\n· Habitación con baño privado (ideal para personas mayores o visitantes)\n· Patio de ropas\n· Antejardín\n\nSegundo Piso:\n\n· Habitación principal con vestier, baño privado y tina\n· Sala de televisión\n· 2 habitaciones adicionales\n· Baño social\n· Estudio\n· 2 balcones\n\n🎁 Se Entrega con (Beneficios adicionales):\n\n· Lámparas decorativas\n· Cortinas\n· Cámaras de seguridad\n· Nevecon (Refrigerador)",
+    "precio_cop": 750,
+    "negociable": false,
+    "destacada": false,
+    "municipio": "Cartago",
+    "imagenes": [
+      "https://res.cloudinary.com/pfqpibhb/image/upload/v1796011428/casas-campestres/TG--1005760032449-1796011257-50.jpg",
+      "https://res.cloudinary.com/pfqpibhb/image/upload/v1796011441/casas-campestres/TG--1005760032449-1796011257-52.jpg",
+      "https://res.cloudinary.com/pfqpibhb/image/upload/v1796011450/casas-campestres/TG--1005760032449-1796011257-54.jpg",
+      "https://res.cloudinary.com/pfqpibhb/image/upload/v1796011469/casas-campestres/TG--1005760032449-1796011257-56.jpg",
+      "https://res.cloudinary.com/pfqpibhb/image/upload/v1796011480/casas-campestres/TG--1005760032449-1796011257-58.jpg"
+    ],
+    "imagenes_titulos": [
+      "Casa esquina",
+      "Habitación",
+      "Estudio",
+      "Sala y comedor",
+      "Baño"
+    ],
+    "fecha_publicacion": "2026-11-30"
   }
 ]
