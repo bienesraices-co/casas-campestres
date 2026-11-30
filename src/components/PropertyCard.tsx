@@ -49,47 +49,52 @@ export function PropertyCard({ property, lang, t, onSelect }: PropertyCardProps)
       : `≈ ${formatCOP(property.precio_cop)}`;
 
   const specs = [
-    hasPositiveNumber(property.area_terreno)
-      ? {
-          key: 'land',
-          icon: Maximize2,
-          value: formatArea(property.area_terreno),
-          label: t.landArea,
-        }
-      : null,
-    hasPositiveNumber(property.area_construida)
-      ? {
-          key: 'built',
-          icon: Ruler,
-          value: formatArea(property.area_construida),
-          label: t.builtArea,
-        }
-      : null,
-    hasPositiveNumber(property.habitaciones)
-      ? {
-          key: 'beds',
-          icon: BedDouble,
-          value: `${property.habitaciones} ${t.bedroomsShort}`,
-          label: t.bedroomsFull,
-        }
-      : null,
-    hasPositiveNumber(property.banos)
-      ? {
-          key: 'baths',
-          icon: Bath,
-          value: `${property.banos} ${t.bathroomsShort}`,
-          label: t.bathroomsFull,
-        }
-      : null,
-    hasPositiveNumber(property.parqueaderos)
-      ? {
-          key: 'parking',
-          icon: Car,
-          value: `${property.parqueaderos} ${t.parkingShort}`,
-          label: t.parkingFull,
-        }
-      : null,
-  ].filter((s): s is NonNullable<typeof s> => s !== null);
+    {
+      key: 'land',
+      icon: Maximize2,
+      value: hasPositiveNumber(property.area_terreno)
+        ? formatArea(property.area_terreno)
+        : null,
+      placeholder: '2.650 m²',
+      label: t.landArea,
+    },
+    {
+      key: 'built',
+      icon: Ruler,
+      value: hasPositiveNumber(property.area_construida)
+        ? formatArea(property.area_construida)
+        : null,
+      placeholder: '480 m²',
+      label: t.builtArea,
+    },
+    {
+      key: 'beds',
+      icon: BedDouble,
+      value: hasPositiveNumber(property.habitaciones)
+        ? `${property.habitaciones} ${t.bedroomsShort}`
+        : null,
+      placeholder: `4 ${t.bedroomsShort}`,
+      label: t.bedroomsFull,
+    },
+    {
+      key: 'baths',
+      icon: Bath,
+      value: hasPositiveNumber(property.banos)
+        ? `${property.banos} ${t.bathroomsShort}`
+        : null,
+      placeholder: `4 ${t.bathroomsShort}`,
+      label: t.bathroomsFull,
+    },
+    {
+      key: 'parking',
+      icon: Car,
+      value: hasPositiveNumber(property.parqueaderos)
+        ? `${property.parqueaderos} ${t.parkingShort}`
+        : null,
+      placeholder: `4 ${t.parkingShort}`,
+      label: t.parkingFull,
+    },
+  ];
 
   return (
     <article className="group bg-white border border-slate-200 rounded-xl overflow-hidden hover:border-slate-300 hover:shadow-md transition-all duration-200 flex flex-col">
@@ -112,9 +117,8 @@ export function PropertyCard({ property, lang, t, onSelect }: PropertyCardProps)
         {/* Card Body */}
         <div className="p-5 flex flex-col flex-1 gap-3">
           {/* Unboxed typographic contextual metadata */}
-          {kickerParts.length > 0 && (
-            <div className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs">
-              {kickerParts.map((part, idx) => (
+          <div className="min-h-4 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-xs">
+            {kickerParts.map((part, idx) => (
                 <span key={part} className="inline-flex items-center gap-1.5">
                   {idx > 0 && (
                     <span className="text-slate-300" aria-hidden="true">
@@ -131,22 +135,21 @@ export function PropertyCard({ property, lang, t, onSelect }: PropertyCardProps)
                     {part}
                   </span>
                 </span>
-              ))}
-            </div>
-          )}
+            ))}
+          </div>
 
           {/* Title & Location */}
-          <div className="space-y-1">
-            <h3 className="font-display text-base font-semibold text-slate-900 leading-snug line-clamp-2 group-hover:text-emerald-800 transition-colors">
+          <div>
+            <h3 className="font-display text-base font-semibold text-slate-900 leading-snug line-clamp-2 min-h-10 group-hover:text-emerald-800 transition-colors">
               {title}
             </h3>
-            {hasValue(locationLine) && (
-              <p className="text-xs text-slate-500 truncate">{locationLine}</p>
-            )}
+            <p className="text-xs text-slate-500 truncate min-h-4">
+              {hasValue(locationLine) ? locationLine : '\u00a0'}
+            </p>
           </div>
 
           {/* Price Block */}
-          <div className="pt-1">
+          <div className="pt-1 min-h-[3.5rem]">
             <div className="font-display text-xl font-bold text-slate-900 tabular-nums tracking-tight">
               {primaryPrice}
             </div>
@@ -155,24 +158,23 @@ export function PropertyCard({ property, lang, t, onSelect }: PropertyCardProps)
             </div>
           </div>
 
-          {/* Strict Conditional Specs Row */}
-          {specs.length > 0 && (
-            <div className="mt-auto pt-3 border-t border-slate-100 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-600">
-              {specs.map((spec) => {
-                const Icon = spec.icon;
-                return (
-                  <span
-                    key={spec.key}
-                    title={spec.label}
-                    className="inline-flex items-center gap-1.5 tabular-nums whitespace-nowrap"
-                  >
-                    <Icon className="w-3.5 h-3.5 text-slate-400 shrink-0" aria-hidden="true" />
-                    <span className="font-medium text-slate-700">{spec.value}</span>
-                  </span>
-                );
-              })}
-            </div>
-          )}
+          {/* Fixed-order specs keep missing values from shifting other fields. */}
+          <div className="mt-auto pt-3 border-t border-slate-100 min-h-[3.25rem] flex flex-wrap content-start items-center gap-x-4 gap-y-2 text-xs text-slate-600">
+            {specs.map((spec) => {
+              const Icon = spec.icon;
+              return (
+                <span
+                  key={spec.key}
+                  title={spec.label}
+                  aria-hidden={spec.value ? undefined : true}
+                  className={`inline-flex items-center gap-1.5 tabular-nums whitespace-nowrap ${spec.value ? '' : 'invisible'}`}
+                >
+                  <Icon className="w-3.5 h-3.5 text-slate-400 shrink-0" aria-hidden="true" />
+                  <span className="font-medium text-slate-700">{spec.value ?? spec.placeholder}</span>
+                </span>
+              );
+            })}
+          </div>
 
           {/* Action Cue */}
           <div className="pt-2 flex items-center justify-between text-xs font-semibold text-emerald-700">

@@ -121,35 +121,41 @@ export function PropertyDetailModal({
     ? property.servicios_publicos.filter(hasValue).join(' · ')
     : null;
 
-  const techSpecs: Array<{ label: string; value: string; mono?: boolean }> = [];
-
-  if (hasPositiveNumber(property.area_terreno)) {
-    techSpecs.push({ label: t.landArea, value: formatArea(property.area_terreno), mono: true });
-  }
-  if (hasPositiveNumber(property.area_construida)) {
-    techSpecs.push({
+  const techSpecs: Array<{ label: string; value: string; mono?: boolean }> = [
+    {
+      label: t.landArea,
+      value: hasPositiveNumber(property.area_terreno)
+        ? formatArea(property.area_terreno)
+        : '',
+      mono: true,
+    },
+    {
       label: t.builtArea,
-      value: formatArea(property.area_construida),
+      value: hasPositiveNumber(property.area_construida)
+        ? formatArea(property.area_construida)
+        : '',
       mono: true,
-    });
-  }
-  if (hasPositiveNumber(property.habitaciones)) {
-    techSpecs.push({
+    },
+    {
       label: t.bedroomsFull,
-      value: String(property.habitaciones),
+      value: hasPositiveNumber(property.habitaciones)
+        ? String(property.habitaciones)
+        : '',
       mono: true,
-    });
-  }
-  if (hasPositiveNumber(property.banos)) {
-    techSpecs.push({ label: t.bathroomsFull, value: String(property.banos), mono: true });
-  }
-  if (hasPositiveNumber(property.parqueaderos)) {
-    techSpecs.push({
+    },
+    {
+      label: t.bathroomsFull,
+      value: hasPositiveNumber(property.banos) ? String(property.banos) : '',
+      mono: true,
+    },
+    {
       label: t.parkingFull,
-      value: String(property.parqueaderos),
+      value: hasPositiveNumber(property.parqueaderos)
+        ? String(property.parqueaderos)
+        : '',
       mono: true,
-    });
-  }
+    },
+  ];
   if (hasPositiveNumber(property.administracion)) {
     techSpecs.push({
       label: t.adminFeeLabel,
@@ -352,7 +358,7 @@ export function PropertyDetailModal({
           {/* Description */}
           {hasValue(description) && (
             <div className="max-w-3xl">
-              <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed whitespace-pre-line break-words">
                 {description}
               </p>
             </div>

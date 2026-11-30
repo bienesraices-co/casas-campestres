@@ -59,7 +59,7 @@ export function formatCompactUSD(copValue: number): string {
 }
 
 export function formatArea(sqm: number): string {
-  return `${new Intl.NumberFormat('es-CO', { maximumFractionDigits: 0 }).format(sqm)} m²`;
+  return `${new Intl.NumberFormat('es-CO', { maximumFractionDigits: 2 }).format(sqm)} m²`;
 }
 
 export function buildGeneralWhatsAppUrl(lang: Language): string {
