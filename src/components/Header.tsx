@@ -14,11 +14,11 @@ export function Header({ lang, onLanguageChange, t }: HeaderProps) {
 
   return (
     <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-slate-200">
-      <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4 sm:gap-8">
+      <div className="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-8">
         {/* Zone 1: Single-line brand wordmark */}
         <a
           href="#catalog"
-          className="font-display text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded"
+          className="font-display text-base sm:text-lg font-bold tracking-tight text-slate-900 whitespace-nowrap min-w-0 truncate focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded"
         >
           {t.brandName}
         </a>
@@ -55,7 +55,7 @@ export function Header({ lang, onLanguageChange, t }: HeaderProps) {
         </nav>
 
         {/* Zone 3: Language Switcher + Primary WhatsApp CTA */}
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
           <div
             role="group"
             aria-label="Language selector"
@@ -64,7 +64,7 @@ export function Header({ lang, onLanguageChange, t }: HeaderProps) {
             <button
               type="button"
               onClick={() => onLanguageChange('es')}
-              className={`px-2.5 py-1 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              className={`px-2 sm:px-2.5 py-1 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 lang === 'es'
                   ? 'bg-white text-slate-900 shadow-xs'
                   : 'text-slate-600 hover:text-slate-900'
@@ -75,7 +75,7 @@ export function Header({ lang, onLanguageChange, t }: HeaderProps) {
             <button
               type="button"
               onClick={() => onLanguageChange('en')}
-              className={`px-2.5 py-1 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+              className={`px-2 sm:px-2.5 py-1 text-xs font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                 lang === 'en'
                   ? 'bg-white text-slate-900 shadow-xs'
                   : 'text-slate-600 hover:text-slate-900'
@@ -89,10 +89,11 @@ export function Header({ lang, onLanguageChange, t }: HeaderProps) {
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+            aria-label={t.contactBtn}
+            className="inline-flex items-center gap-2 px-2.5 sm:px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-emerald-700 hover:bg-emerald-800 rounded-lg transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
           >
             <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>{t.contactBtn}</span>
+            <span className="hidden sm:inline">{t.contactBtn}</span>
           </a>
         </div>
       </div>

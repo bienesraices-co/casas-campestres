@@ -342,7 +342,7 @@ export function FilterSidebar({
             className="fixed inset-0 bg-slate-900/50 backdrop-blur-[1px]"
             onClick={onCloseMobile}
           />
-          <div className="relative w-full max-w-sm bg-white h-full overflow-y-auto p-5 flex flex-col justify-between shadow-2xl">
+          <div className="relative w-full max-w-sm bg-white h-dvh overflow-y-auto p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] flex flex-col justify-between shadow-2xl">
             <div>
               <div className="flex items-center justify-end mb-2">
                 <button

@@ -1,0 +1,24 @@
+services:
+  telegram-worker:
+    build:
+      context: ./telegram-worker
+    container_name: casas-campestres-telegram
+    restart: unless-stopped
+    dns:
+      - 1.1.1.1
+      - 8.8.8.8
+    env_file:
+      - credenciales-automatizacion.env
+    environment:
+      DATA_DIR: /data
+      WHISPER_CACHE: /models
+      # Estas credenciales son solo para Vercel; no se pasan al contenedor.
+      GITHUB_TOKEN: ""
+      N8N_API_TOKEN: ""
+    volumes:
+      - telegram_data:/data
+      - whisper_models:/models
+
+volumes:
+  telegram_data:
+  whisper_models:

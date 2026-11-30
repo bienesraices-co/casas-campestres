@@ -232,7 +232,7 @@ export function PropertyDetailModal({
       />
 
       {/* Modal Container */}
-      <div className="relative z-10 w-full max-w-4xl h-full sm:h-auto sm:max-h-[92vh] bg-white sm:rounded-2xl border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
+      <div className="relative z-10 w-full max-w-4xl h-dvh sm:h-auto sm:max-h-[92vh] bg-white sm:rounded-2xl border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
         {/* Top Close Header */}
         <div className="flex items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b border-slate-200 bg-white shrink-0">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 min-w-0">
@@ -396,7 +396,7 @@ export function PropertyDetailModal({
               <h3 className="font-display text-base font-bold text-slate-900">
                 {t.amenitiesTitle}
               </h3>
-              <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-2.5">
+              <ul className="grid grid-cols-1 min-[420px]:grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-2.5">
                 {amenities.map((amenity) => (
                   <li
                     key={amenity}
@@ -446,7 +446,7 @@ export function PropertyDetailModal({
         </div>
 
         {/* Fixed Bottom WhatsApp CTA Bar */}
-        <div className="px-5 sm:px-7 py-4 bg-white border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 shrink-0">
+        <div className="px-5 sm:px-7 py-4 pb-[calc(1rem+env(safe-area-inset-bottom))] bg-white border-t border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 shrink-0">
           <div className="hidden sm:block min-w-0">
             <div className="text-sm font-semibold text-slate-900 truncate">{title}</div>
             <div className="font-mono text-xs text-slate-500 tabular-nums">
